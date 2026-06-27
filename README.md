@@ -28,3 +28,5 @@ matplotlib – for visualizing predictions and performance
 RandomForestRegressor / LinearRegression – machine learning models for price prediction
 
 OUTPUT 
+<img width="718" height="254" alt="image" src="https://github.com/user-attachments/assets/81771fd3-2613-4043-968b-61d56dd52843" />
+
